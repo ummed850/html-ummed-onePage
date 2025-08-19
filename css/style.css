@@ -1,0 +1,240 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: arial;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.arrow{
+    width: 50px;
+    cursor: pointer;
+    font-size: 30px;
+    background-color: brown;
+    position: fixed;
+    padding: 8px;
+    display: none;
+    text-align: center;
+    line-height: 50px;
+    right: 10px;
+    bottom: 10px;
+    border-radius: 50%;
+}
+
+
+#main{
+    width: 100%;
+    height: auto;
+    background-image: url('../images/waves.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+#main1{
+    width: 65%;
+    height: auto;
+    margin: auto;
+   
+}
+
+#header{
+    height: auto;
+    background-image: url('../images/headerbg.jpg');
+    background-position: center center;
+    background-size: cover;
+    border-bottom: 10px solid #0083ce;
+   
+}
+
+.overlay{
+    width: 100%;
+    height: 100%;
+}
+
+#header> .overlay{
+    background-image: url('../images/gridtile.png');
+    padding-bottom: 20px;
+}
+
+.logo{
+    padding: 40px;
+    text-align: center;
+}
+
+.logo>img{
+    width: 300px;
+}
+
+.Headertext{
+    width: 41%;
+    border: 0.1px solid cyan;
+    font-size: 40px;
+    color: white;
+    margin: 50px auto;
+    padding: 30px 40px;
+    text-align: center;
+    text-transform: uppercase;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+.manubar{
+    margin-top: 110px;
+}
+
+.manubar>ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.manubar>ul>li {
+    padding: 15px 25px;
+    color: white;
+    border-right: 2px solid white;
+
+}
+
+.manubar>ul>li:last-child{
+    border: 0px;
+
+}
+
+
+.top{
+    height: 300px;
+   
+}
+
+.top .overlay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.toptext{
+    font-size: 25px;
+    font-weight: bold;
+    padding: 5px 10px;
+    margin: 50px 0px;
+    color: white;
+    border: 8px solid white;
+}
+
+#home .top{
+    background-image: url('../images/3.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.bottem {
+    border: 0.1px solid white;
+    height: auto;
+    background-color: white;
+}
+
+.bottem p {
+    text-align: center;
+    margin-top: 50px;
+    line-height: 25px;
+   
+}
+
+.content{
+    text-align: center;
+    
+    line-height: 35px;
+    padding: 25px 0px;
+    margin-top: 40px;
+}
+
+.mail{
+    font-size: 18px;
+}
+
+.img{
+    
+    text-align: center;
+    padding: 50px 0px;
+    margin-top: 30px;
+}
+
+.backtop{
+    font-size: 30px;
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 50px;
+}
+
+#about .top{
+    background-image: url('../images/1.jpg');
+    background-position: 150px 0px;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#services .top{
+    background-image: url('../images/2.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#training .top{
+    background-image: url('../images/banner-7.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#Contact .top{
+    background-image: url('../images/4.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.contact1 {
+    font-size: 35px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.contactdetails {
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+   
+
+}
+
+.backtop1{
+        text-align: center;
+        color: white;
+        padding: 15px 0px;
+        line-height: 28px;
+       background-color:rgba(0, 0, 0, 0.6); 
+}
+
+.backtotop{
+    font-size: 25px;
+}
+
+.wscube{
+    font-size: 10px;
+}
+
+
+
+
